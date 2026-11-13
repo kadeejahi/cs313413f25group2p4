@@ -56,7 +56,26 @@ public class StopwatchAdapter extends Activity implements StopwatchModelListener
     }
 
     // TODO remaining lifecycle methods
+    @Override
+    protected void onResume() {
+        super.onResume();
+    }
 
+    @Override
+    protected void onPause() {
+        super.onPause();
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+    }
+//Above added by kadeeja
     /**
      * Updates the seconds and minutes in the UI.
      * @param time
